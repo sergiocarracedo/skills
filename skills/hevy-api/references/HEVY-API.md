@@ -281,7 +281,6 @@ Create a new routine.
 ```
 
 **Notes:**
-
 - `exercise_template_id` must be a valid ID from `GET /exercise_templates`
 - `title` is required
 - `folder_id` is optional; use `GET /routine_folders` to list available folder IDs
@@ -382,7 +381,6 @@ Create a new custom exercise template.
 ```
 
 **Error Responses:**
-
 - `400` — Invalid request body
 - `403` — `exceeds-custom-exercise-limit` (account limit reached)
 
@@ -522,7 +520,6 @@ Fetch all historical sets logged for a specific exercise template.
 ## Muscle Groups
 
 Primary muscle groups:
-
 - `chest`, `back`, `shoulders`, `biceps`, `triceps`, `forearms`
 - `core`, `quadriceps`, `hamstrings`, `glutes`, `calves`, `cardio`, `other`
 

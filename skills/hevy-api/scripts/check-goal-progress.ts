@@ -1,9 +1,11 @@
 import { config } from "dotenv";
 import { resolve } from "path";
+import { fileURLToPath } from "url";
 import { readFileSync, existsSync } from "fs";
 
-// Load .env from project root
-config({ path: resolve(process.cwd(), ".env") });
+// Resolve paths from the workspace root so the script can run from any cwd
+const WORKSPACE_ROOT = fileURLToPath(new URL("../../../", import.meta.url));
+config({ path: resolve(WORKSPACE_ROOT, ".env") });
 
 interface HevySet {
   type: string;
@@ -141,8 +143,8 @@ function calculateProgress(current: number, start: number, target: number): numb
 }
 
 async function checkGoalProgress(): Promise<void> {
-  const goalsPath = resolve(process.cwd(), "data", "goals.md");
-  const workoutsPath = resolve(process.cwd(), "data", "workouts.json");
+  const goalsPath = resolve(WORKSPACE_ROOT, "data", "goals.md");
+  const workoutsPath = resolve(WORKSPACE_ROOT, "data", "workouts.json");
 
   if (!existsSync(goalsPath)) {
     console.error(

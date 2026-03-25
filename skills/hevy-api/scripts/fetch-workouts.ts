@@ -1,9 +1,11 @@
 import { config } from "dotenv";
 import { resolve } from "path";
+import { fileURLToPath } from "url";
 import { writeFileSync } from "fs";
 
-// Load .env from project root
-config({ path: resolve(process.cwd(), ".env") });
+// Resolve paths from the workspace root so the script can run from any cwd
+const WORKSPACE_ROOT = fileURLToPath(new URL("../../../", import.meta.url));
+config({ path: resolve(WORKSPACE_ROOT, ".env") });
 
 const API_BASE = "https://api.hevyapp.com/v1";
 const API_KEY = process.env.HEVY_API_KEY;
@@ -113,7 +115,7 @@ async function fetchWorkouts(days: number, limit: number): Promise<void> {
     }
 
     // Save to data/workouts.json for caching
-    const outputPath = resolve(process.cwd(), "data", "workouts.json");
+    const outputPath = resolve(WORKSPACE_ROOT, "data", "workouts.json");
     writeFileSync(outputPath, JSON.stringify(allWorkouts, null, 2));
 
     // Output to stdout for agent consumption
