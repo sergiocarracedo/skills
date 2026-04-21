@@ -28,6 +28,16 @@ Interact with a Home Assistant instance through its REST API for state reads, se
 - You need to control devices (lights, switches, covers, etc.)
 - You want safe, scriptable Home Assistant automations and diagnostics
 
+### pterm-go-cli
+
+Build and improve Go CLI output and interactive terminal input using PTerm.
+
+**Use when:**
+
+- You want to beautify Go terminal output with sections, headers, tables, trees, or boxes
+- You need progress feedback with spinners, progress bars, or live-updating terminal areas
+- You want interactive prompts in Go CLIs (confirm, select, multiselect, text input)
+
 ## Repository Structure
 
 Each skill lives under `skills/<skill-name>/` and typically includes:
