@@ -1,0 +1,31 @@
+skills/pterm-go-cli/references/api-patterns.md
+  f6426a2880e6ea82 1-163
+skills/pterm-go-cli/SKILL.md
+  f6426a2880e6ea82 1-129
+README.md
+  f6426a2880e6ea82 31-40
+skills/pterm-go-cli/references/components-index.md
+  f6426a2880e6ea82 1-101
+skills/pterm-go-cli/references/quick-recipes.md
+  f6426a2880e6ea82 1-239
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.3.2",
+  "base_commit_sha": "f490671de105bb7624139ba2d615437c1be2b4a9",
+  "prompts": {
+    "f6426a2880e6ea82": {
+      "agent_id": {
+        "tool": "opencode",
+        "id": "ses_24fa903eaffe8d0ZJJWjrynoX2",
+        "model": "github-copilot/gpt-5.3-codex"
+      },
+      "human_author": "Sergio Carracedo",
+      "messages": [],
+      "total_additions": 644,
+      "total_deletions": 634,
+      "accepted_lines": 642,
+      "overriden_lines": 0
+    }
+  }
+}
