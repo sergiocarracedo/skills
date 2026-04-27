@@ -1,0 +1,29 @@
+skills/home-assistant-api/SKILL.md
+  21e6ee386d3aab0c 4-12,14
+skills/shaders-com/SKILL.md
+  21e6ee386d3aab0c 3-5
+skills/pterm-go-cli/SKILL.md
+  21e6ee386d3aab0c 3,5
+skills/hevy-api/SKILL.md
+  21e6ee386d3aab0c 3-5
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.3.4",
+  "base_commit_sha": "b8ac3eab22fa6161ee1c98bb039e72bd23642d0d",
+  "prompts": {
+    "21e6ee386d3aab0c": {
+      "agent_id": {
+        "tool": "opencode",
+        "id": "ses_22f6adda4ffeph4oQcPgfl6oIa",
+        "model": "github-copilot/gpt-5.4"
+      },
+      "human_author": "Sergio Carracedo",
+      "messages": [],
+      "total_additions": 20,
+      "total_deletions": 16,
+      "accepted_lines": 18,
+      "overriden_lines": 0
+    }
+  }
+}
