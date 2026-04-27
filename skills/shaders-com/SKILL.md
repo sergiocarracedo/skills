@@ -1,6 +1,8 @@
 ---
 name: shaders-com
-description: Build reusable canvas-based shaders with shaders.com components in frontend projects. Use when adding animated shader backgrounds or decorative effects, composing shader nodes, wiring `shaderRenderer` and `createUniformsMap`, or porting a shaders.com setup into Astro, React, Next.js, or plain browser code.
+description: Build reusable canvas-based shaders and animated WebGL effects with shaders.com components in frontend projects. Use when adding shader backgrounds, decorative canvas effects, animated hero sections, or layered visual treatments, composing shader nodes, wiring `shaderRenderer` and `createUniformsMap`, or porting a shaders.com setup into Astro, React, Next.js, or plain browser code.
+metadata:
+  tags: shaders, shaders.com, webgl, canvas, threejs, frontend, react, nextjs, astro, animation
 ---
 
 # Shaders.com

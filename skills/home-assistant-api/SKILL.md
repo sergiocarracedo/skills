@@ -1,17 +1,17 @@
 ---
 name: home-assistant-api
 description: >
-  Interact with a Home Assistant instance via its REST API using curl. Supports
-  reading entity states, calling services to control devices (lights, switches,
-  locks, covers, media players, etc.), firing events, rendering templates,
-  querying history, logbook, and calendars. Also supports destructive operations
-  (delete entity, validate config) with mandatory user confirmation.
-  Use when the user asks to: check devices or sensors in Home Assistant, turn
-  on/off lights or switches, control smart home devices, query entity history,
-  inspect the HA config, fire automations or scripts, or any task that requires
-  talking to a Home Assistant instance via its REST API.
+  Interact with a Home Assistant instance through its REST API using curl.
+  Supports reading entity states, controlling smart home devices, calling
+  services for lights, switches, covers, locks, climate, and media players,
+  rendering templates, querying history and logbook data, and firing events.
+  Also supports destructive operations (delete entity, validate config) with
+  mandatory user confirmation. Use when the user asks to check sensors or
+  devices in Home Assistant, turn lights or switches on and off, inspect HA
+  configuration, query automations or entity history, or control smart home
+  devices through the Home Assistant API.
 metadata:
-  tags: home assistant, ha, api
+  tags: home assistant, smart home, home automation, sensors, lights, switches, devices, ha, api
 ---
 
 # Home Assistant API Skill

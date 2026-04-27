@@ -1,6 +1,8 @@
 ---
 name: hevy-api
-description: Interact with Hevy fitness API to fetch workouts, routines, exercise data, and more. Requires HEVY_API_KEY in .env file. Use when analyzing training history, checking recent workouts, exploring exercise history, or managing routines and folders.
+description: Interact with the Hevy fitness API to fetch workouts, workout events, routines, folders, exercise templates, and exercise history. Requires HEVY_API_KEY in .env file. Use when analyzing training history, checking recent workouts, tracking exercise progression, inspecting workout stats, or managing routines and folders.
+metadata:
+  tags: hevy, fitness, workout tracker, workouts, exercise, training, progression, routines, api
 ---
 
 # Hevy API Skill

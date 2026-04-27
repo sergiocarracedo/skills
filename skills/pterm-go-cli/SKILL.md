@@ -1,8 +1,8 @@
 ---
 name: pterm-go-cli
-description: Build and improve Go CLI output and interactive terminal input using PTerm. Use when the user asks to beautify terminal output, add tables/charts/spinners/progress bars, add interactive prompts (confirm/select/multiselect/text input), improve CLI UX, or explain how to use PTerm APIs and options in Go.
+description: Build and improve Go CLI output, terminal UI, and interactive prompts using PTerm. Use when the user asks to beautify terminal output, add tables, charts, spinners, progress bars, or live areas, add interactive prompts such as confirm, select, multiselect, or text input, improve Go CLI UX, or explain how to use PTerm APIs and options.
 metadata:
-  tags: golang, go, cli, terminal, pterm, tui, interactive-input
+  tags: golang, go, cli, terminal, terminal ui, tui, pterm, prompts, interactive input
 ---
 
 # PTerm Go CLI Skill
